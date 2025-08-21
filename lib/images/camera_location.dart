@@ -1,6 +1,0 @@
-
-
-enum CameraLocation {
-  front,
-  back
-}
