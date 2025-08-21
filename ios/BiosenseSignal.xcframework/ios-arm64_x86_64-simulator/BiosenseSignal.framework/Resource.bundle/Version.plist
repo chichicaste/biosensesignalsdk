@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>StringsTable</key>
+	<string>Version</string>
+	<key>BIOFullSDKVersion</key>
+	<string>5.9.1.3b3426d6</string>
+	<key>BIOVersion</key>
+	<string>5.9.1</string>
+	<key>BIOBuildNumber</key>
+	<string>7</string>
+</dict>
+</plist>
