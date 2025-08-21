@@ -47,7 +47,6 @@ android {
         main.java.srcDirs += 'src/main/kotlin'
     }
 
-    namespace 'com.biosensesignal.flutter_sdk'
 }
 
 dependencies {
