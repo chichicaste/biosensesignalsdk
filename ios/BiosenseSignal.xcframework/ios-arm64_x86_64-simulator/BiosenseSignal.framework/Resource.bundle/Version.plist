@@ -5,10 +5,10 @@
 	<key>StringsTable</key>
 	<string>Version</string>
 	<key>BIOFullSDKVersion</key>
-	<string>5.9.1.3b3426d6</string>
+	<string>5.11.1.f4a29df0</string>
 	<key>BIOVersion</key>
-	<string>5.9.1</string>
+	<string>5.11.1</string>
 	<key>BIOBuildNumber</key>
-	<string>7</string>
+	<string>6</string>
 </dict>
 </plist>

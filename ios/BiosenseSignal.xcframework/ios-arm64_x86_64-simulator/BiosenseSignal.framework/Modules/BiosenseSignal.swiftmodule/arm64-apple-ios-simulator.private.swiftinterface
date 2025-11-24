@@ -1,6 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 5.10 (swiftlang-5.10.0.13 clang-1500.3.9.4)
+// swift-compiler-version: Apple Swift version 6.0.3 effective-5.10 (swiftlang-6.0.3.1.10 clang-1600.0.30.1)
 // swift-module-flags: -target arm64-apple-ios14.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name BiosenseSignal
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface
 import AVFoundation
 @_exported import BiosenseSignal
 import CoreBluetooth
@@ -213,6 +214,9 @@ extension BiosenseSignal.LowHemoglobinRisk : BiosenseSignal.BIOCustomStringConve
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignSD1) @objcMembers public class VitalSignSD1 : BiosenseSignal.VitalSignInt {
   @objc deinit
 }
+@objc(BIOLogsListener) public protocol LogsListener {
+  @objc func onLogsReady(logsInfo: BiosenseSignal.LogsInfo)
+}
 @available(*, deprecated, message: "Use `UserInformation` instead.")
 @objc(BIOSubjectDemographic) @objcMembers public class SubjectDemographic : ObjectiveC.NSObject {
   @objc final public let sex: BiosenseSignal.Sex
@@ -315,6 +319,12 @@ extension BiosenseSignal.HighTotalCholesterolRisk : BiosenseSignal.BIOCustomStri
 @objc(BIOVitalSignConfidence) @objcMembers public class VitalSignConfidence : ObjectiveC.NSObject {
   @objc final public let level: BiosenseSignal.ConfidenceLevel
   @objc public init(level: BiosenseSignal.ConfidenceLevel)
+  @objc deinit
+}
+@objc(BIOLogsConfiguration) @objcMembers public class LogsConfiguration : ObjectiveC.NSObject {
+  @objc final public let level: BiosenseSignal.LogsLevel
+  @objc final public let saveToPublicFolder: Swift.Bool
+  @objc public init(level: BiosenseSignal.LogsLevel, saveToPublicFolder: Swift.Bool)
   @objc deinit
 }
 @objc(BIOSessionInfoListener) public protocol SessionInfoListener {
@@ -802,6 +812,9 @@ extension UIKit.UIDeviceOrientation : BiosenseSignal.BIOCustomStringConvertible 
     get
   }
 }
+@_hasMissingDesignatedInitializers @objc(BIOVitalSignCardiacWorkload) @objcMembers public class VitalSignCardiacWorkload : BiosenseSignal.VitalSignDouble {
+  @objc deinit
+}
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignRMSSD) @objcMembers public class VitalSignRMSSD : BiosenseSignal.VitalSignInt {
   @objc deinit
 }
@@ -836,6 +849,9 @@ extension UIKit.UIDeviceOrientation : BiosenseSignal.BIOCustomStringConvertible 
   @objc weak public var imageListener: (any BiosenseSignal.ImageListener)? {
     get
   }
+  @objc weak public var logsListener: (any BiosenseSignal.LogsListener)? {
+    get
+  }
   @objc public var detectionAlwaysOn: Swift.Bool {
     get
   }
@@ -854,12 +870,16 @@ extension UIKit.UIDeviceOrientation : BiosenseSignal.BIOCustomStringConvertible 
   @objc public var analyticsEnabled: Swift.Bool {
     get
   }
+  @objc public var logsConfiguration: BiosenseSignal.LogsConfiguration? {
+    get
+  }
   @objc public func build(licenseDetails: BiosenseSignal.LicenseDetails) throws -> any BiosenseSignal.Session
   @objc public func withSessionInfoListener(_ listener: (any BiosenseSignal.SessionInfoListener)?) -> BiosenseSignal.SessionBuilder
   @objc public func withVitalSignsListener(_ listener: (any BiosenseSignal.VitalSignsListener)?) -> BiosenseSignal.SessionBuilder
   @objc public func withImageListener(_ listener: (any BiosenseSignal.ImageListener)?) -> BiosenseSignal.SessionBuilder
   @objc public func withOptions(options: [Swift.String : Any]) -> BiosenseSignal.SessionBuilder
   @objc public func withAnalytics() -> BiosenseSignal.SessionBuilder
+  @objc(withLogsConfiguration:listener:) public func withLogs(configuration: BiosenseSignal.LogsConfiguration, listener: (any BiosenseSignal.LogsListener)? = nil) -> BiosenseSignal.SessionBuilder
   @objc deinit
 }
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignHemoglobinA1C) @objcMembers public class VitalSignHemoglobinA1C : BiosenseSignal.VitalSignDouble {
@@ -928,6 +948,11 @@ extension BiosenseSignal.VitalSignsResults {
   @objc final public let smokingStatus: BiosenseSignal.SmokingStatus
   @objc deinit
 }
+@_hasMissingDesignatedInitializers @objc(BIOLogsInfo) @objcMembers public class LogsInfo : ObjectiveC.NSObject {
+  @objc final public let logsPath: Swift.String
+  @objc final public let measurementDuration: Swift.Int
+  @objc deinit
+}
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignDouble) @objcMembers public class VitalSignDouble : ObjectiveC.NSObject, BiosenseSignal.VitalSign {
   @objc public var type: BiosenseSignal.VitalSignType {
     get
@@ -968,6 +993,13 @@ extension BiosenseSignal.VitalSignDouble : BiosenseSignal.BIOCustomStringConvert
   @objc public init(systolic: Swift.Int, diastolic: Swift.Int)
   @objc deinit
 }
+@_hasMissingDesignatedInitializers @objc(BIOVitalSignASCVDRiskLevel) @objcMembers public class VitalSignASCVDRiskLevel : ObjectiveC.NSObject, BiosenseSignal.VitalSign {
+  @objc public var type: BiosenseSignal.VitalSignType {
+    get
+  }
+  @objc final public let value: BiosenseSignal.ASCVDRiskLevel
+  @objc deinit
+}
 @objc(BIOCameraLocation) public enum CameraLocation : Swift.Int {
   case front
   case back
@@ -987,6 +1019,9 @@ extension BiosenseSignal.VitalSignDouble : BiosenseSignal.BIOCustomStringConvert
   @objc override dynamic public init()
   @objc deinit
 }
+@_hasMissingDesignatedInitializers @objc(BIOVitalSignMeanArterialPressure) @objcMembers public class VitalSignMeanArterialPressure : BiosenseSignal.VitalSignInt {
+  @objc deinit
+}
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignHighTotalCholesterolRisk) @objcMembers public class VitalSignHighTotalCholesterolRisk : ObjectiveC.NSObject, BiosenseSignal.VitalSign {
   @objc public var type: BiosenseSignal.VitalSignType {
     get
@@ -996,6 +1031,22 @@ extension BiosenseSignal.VitalSignDouble : BiosenseSignal.BIOCustomStringConvert
 }
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignOxygenSaturation) @objcMembers public class VitalSignOxygenSaturation : BiosenseSignal.VitalSignInt {
   @objc deinit
+}
+@objc(BIOASCVDRiskLevel) public enum ASCVDRiskLevel : Swift.Int {
+  case unknown
+  case low
+  case medium
+  case high
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+extension BiosenseSignal.ASCVDRiskLevel : BiosenseSignal.BIOCustomStringConvertible {
+  public var bioDescription: Swift.String {
+    get
+  }
 }
 @_inheritsConvenienceInitializers @objc(BIOVitalSignTypes) @objcMembers public class VitalSignTypes : ObjectiveC.NSObject {
   @objc public static let none: BiosenseSignal.VitalSignTypeBitmaskCode
@@ -1029,6 +1080,11 @@ extension BiosenseSignal.VitalSignDouble : BiosenseSignal.BIOCustomStringConvert
   @objc public static let lowHemoglobinRisk: BiosenseSignal.VitalSignTypeBitmaskCode
   @objc public static let highTotalCholesterolRisk: BiosenseSignal.VitalSignTypeBitmaskCode
   @objc public static let highFastingGlucoseRisk: BiosenseSignal.VitalSignTypeBitmaskCode
+  @objc public static let cardiacWorkload: BiosenseSignal.VitalSignTypeBitmaskCode
+  @objc public static let ascvdRiskLevel: BiosenseSignal.VitalSignTypeBitmaskCode
+  @objc public static let meanArterialPressure: BiosenseSignal.VitalSignTypeBitmaskCode
+  @objc public static let pulsePressure: BiosenseSignal.VitalSignTypeBitmaskCode
+  @objc public static let bodyTensionScore: BiosenseSignal.VitalSignTypeBitmaskCode
   @objc public var all: [BiosenseSignal.VitalSignType] {
     @objc get
   }
@@ -1085,6 +1141,9 @@ extension BiosenseSignal.FaceAngles {
     @objc get
   }
 }
+@_hasMissingDesignatedInitializers @objc(BIOVitalSignPulsePressure) @objcMembers public class VitalSignPulsePressure : BiosenseSignal.VitalSignInt {
+  @objc deinit
+}
 @_inheritsConvenienceInitializers @objc(BIOSessionEnabledVitalSigns) @objcMembers public class SessionEnabledVitalSigns : ObjectiveC.NSObject {
   @objc final public let deviceEnabled: BiosenseSignal.EnabledVitalSigns
   @objc final public let measurementModeEnabled: BiosenseSignal.EnabledVitalSigns
@@ -1108,6 +1167,9 @@ public struct ImageRGB {
   public let red: Swift.Int
   public let green: Swift.Int
   public let blue: Swift.Int
+}
+@_hasMissingDesignatedInitializers @objc(BIOVitalSignBodyTensionScore) @objcMembers public class VitalSignBodyTensionScore : BiosenseSignal.VitalSignInt {
+  @objc deinit
 }
 public struct SessionFolder {
 }
@@ -1197,6 +1259,9 @@ public typealias AlertDomain = Swift.String
   @objc weak public var fallDetectionListener: (any BiosenseSignal.FallDetectionListener)? {
     get
   }
+  @objc weak public var logsListener: (any BiosenseSignal.LogsListener)? {
+    get
+  }
   @objc public var options: [Swift.String : Any]? {
     get
   }
@@ -1206,12 +1271,16 @@ public typealias AlertDomain = Swift.String
   @objc public var analyticsEnabled: Swift.Bool {
     get
   }
+  @objc public var logsConfiguration: BiosenseSignal.LogsConfiguration? {
+    get
+  }
   @objc public func build(licenseDetails: BiosenseSignal.LicenseDetails) throws -> any BiosenseSignal.Session
   @objc public func withSessionInfoListener(_ listener: (any BiosenseSignal.SessionInfoListener)?) -> BiosenseSignal.PPGDeviceSessionBuilder
   @objc public func withVitalSignsListener(_ listener: (any BiosenseSignal.VitalSignsListener)?) -> BiosenseSignal.PPGDeviceSessionBuilder
   @objc public func withPPGDeviceInfoListener(_ listener: (any BiosenseSignal.PPGDeviceInfoListener)?) -> BiosenseSignal.PPGDeviceSessionBuilder
   @objc public func withOptions(options: [Swift.String : Any]) -> BiosenseSignal.PPGDeviceSessionBuilder
   @objc public func withAnalytics() -> BiosenseSignal.PPGDeviceSessionBuilder
+  @objc(withLogsConfiguration:listener:) public func withLogs(configuration: BiosenseSignal.LogsConfiguration, listener: (any BiosenseSignal.LogsListener)? = nil) -> BiosenseSignal.PPGDeviceSessionBuilder
   @objc deinit
 }
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignBloodPressure) @objcMembers public class VitalSignBloodPressure : ObjectiveC.NSObject, BiosenseSignal.VitalSign {
@@ -1494,6 +1563,12 @@ extension BiosenseSignal.VitalSignWellnessLevel : BiosenseSignal.BIOCustomString
 @_hasMissingDesignatedInitializers @objc(BIOVitalSignPNSIndex) @objcMembers public class VitalSignPNSIndex : BiosenseSignal.VitalSignDouble {
   @objc deinit
 }
+@_hasMissingDesignatedInitializers @objc(BIOLogsLevel) @objcMembers public class LogsLevel : ObjectiveC.NSObject {
+  @objc final public let rawValue: Swift.Int
+  @objc final public let name: Swift.String
+  @objc public static let `default`: BiosenseSignal.LogsLevel
+  @objc deinit
+}
 @objc(BIOSmokingStatus) public enum SmokingStatus : Swift.Int {
   case unspecified
   case smoker
@@ -1537,6 +1612,9 @@ extension BiosenseSignal.SensorSourceType : Swift.RawRepresentable {}
 extension BiosenseSignal.CameraLocation : Swift.Equatable {}
 extension BiosenseSignal.CameraLocation : Swift.Hashable {}
 extension BiosenseSignal.CameraLocation : Swift.RawRepresentable {}
+extension BiosenseSignal.ASCVDRiskLevel : Swift.Equatable {}
+extension BiosenseSignal.ASCVDRiskLevel : Swift.Hashable {}
+extension BiosenseSignal.ASCVDRiskLevel : Swift.RawRepresentable {}
 extension BiosenseSignal.HighFastingGlucoseRisk : Swift.Equatable {}
 extension BiosenseSignal.HighFastingGlucoseRisk : Swift.Hashable {}
 extension BiosenseSignal.HighFastingGlucoseRisk : Swift.RawRepresentable {}

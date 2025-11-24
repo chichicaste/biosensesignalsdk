@@ -45,6 +45,11 @@ NS_SWIFT_NAME(VitalSignTypesBitmaskCode)
 @property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode lowHemoglobinRisk;
 @property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode highTotalCholesterolRisk;
 @property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode highFastingGlucoseRisk;
+@property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode cardiacWorkload;
+@property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode ascvdRiskLevel;
+@property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode meanArterialPressure;
+@property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode pulsePressure;
+@property (class, nonatomic, readonly) BIOVitalSignTypeBitmaskCode bodyTensionScore;
 
 @end
 

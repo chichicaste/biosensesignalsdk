@@ -14,11 +14,11 @@
 		</data>
 		<key>Headers/BIOVitalSignTypesBitmaskCode.h</key>
 		<data>
-		/I0M9Mr3UajEcxTMrktDQmYM11o=
+		U51VrXFdJm1czAIXEhkQZcypr+I=
 		</data>
 		<key>Headers/BiosenseSignal-Swift.h</key>
 		<data>
-		HzF4wkWwwKr2Xfh/6vnbJau1GB4=
+		9NScX5pQNp4ZviEi/hQQ00JIvSs=
 		</data>
 		<key>Headers/BiosenseSignal.h</key>
 		<data>
@@ -26,55 +26,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		BkEki3aUFfg6hry4l5pJsyBGb5Y=
+		grfE9ARuSMu9tMUrlDSD+PFtBbU=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		8Gadu6jtV6l2X3LofhxAnczq3hI=
+		yHbwTaYADKN80+lz6Bd5hztuPjQ=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		p8T+8UE516AV1o6PsqXTghF9GOs=
+		XsHSaJJqyWziOo18CYX3tJnmauQ=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		BXvNoIhcwKC9PEOKjC0gpBq5+yg=
+		xac52YNKO8YxV/5xEoG1SoUO5fY=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		TcXP8Kkp1gjvUoOq3WI7CxYZ3FM=
+		o6/QkDTk/4yW3OBb5AiHNsIKpHc=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		CDXy3V7zqZRWBI6Crkp5/3WVMT4=
+		xW5FssVkruNXxdQTOuGelCsxAz8=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		TcXP8Kkp1gjvUoOq3WI7CxYZ3FM=
+		o6/QkDTk/4yW3OBb5AiHNsIKpHc=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		xM3Wla4pUfvK5UJ+E74XeDLOiFc=
+		ZRYfN/3muWF2PjbaP3rU0vR9x9A=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		BXvNoIhcwKC9PEOKjC0gpBq5+yg=
+		xac52YNKO8YxV/5xEoG1SoUO5fY=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		dX3s+7uwDzhx7Dla3id/rRjzSoA=
+		Tszs22iLwBUXhpF2ZP/E7PeupIg=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		w5My09pvtLxbY76XfRfG9bW/xhU=
+		IKLwyX5PWte1R0m49KqRpw+h4pg=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dX3s+7uwDzhx7Dla3id/rRjzSoA=
+		Tszs22iLwBUXhpF2ZP/E7PeupIg=
 		</data>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		LQNayNjpLGLcgK6rr6v5qhrk1+8=
+		kXoUUU6lBUzV14LWsD1xmRGPy/E=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -116,9 +116,13 @@
 		<data>
 		99ealYYlWiHdB25bUKIKr95l3FA=
 		</data>
+		<key>Resource.bundle/LoggerConfig.json</key>
+		<data>
+		qMzO6B3dzoDNiudiCqzO1PNC2go=
+		</data>
 		<key>Resource.bundle/Version.plist</key>
 		<data>
-		6NeObJKNckhmN/ZtwxDwthrjaJw=
+		BH/dvdgKkjU02i9tWOaQ+utYWjs=
 		</data>
 		<key>certificate.pem</key>
 		<data>
@@ -158,11 +162,11 @@
 		</data>
 		<key>models.bundle/Info.plist</key>
 		<data>
-		UHFhzrHVsrjYZ4kM27yurlgMnRI=
+		7NSgOkNOa6Nk/M2WKjGxW+10iEU=
 		</data>
 		<key>models.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		N0qbjPzMyzeonK0BMb84MizFY2k=
+		1StfQH2J+PmOfZ9xbizCtmrzA3k=
 		</data>
 		<key>models.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -170,11 +174,11 @@
 		</data>
 		<key>models.bundle/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		dtHf85taJlcszkBkjd1zj/+Cn0M=
+		A6sMwXzMcD869uRORHDZ15IZKAo=
 		</data>
 		<key>models.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		OTzDnV7xk9bwPdn3P8H++/AvkLI=
+		iCKrCaH23HFcI+uR9UJKjuueVRs=
 		</data>
 		<key>models.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -182,23 +186,23 @@
 		</data>
 		<key>models.bundle/bp_135_fps.model.input.polar.bin</key>
 		<data>
-		DmTuggIHotfM6Cu2PyLu6Euej2A=
+		aspjutI6AHjYjpxUgG/ekevc3pk=
 		</data>
 		<key>models.bundle/bp_135_fps.model.polar.bin</key>
 		<data>
-		+oSBVy5TravCTmjyvpTgJakgG0M=
+		uBJ/ynS9FawnrJhwC0Rh7ESrHfE=
 		</data>
 		<key>models.bundle/bp_135_fps_2.model.polar.bin</key>
 		<data>
-		iecjHUXjNdbkG8FpSE1Cp/PDTIU=
+		XrfUVIhe4UnIHe+7kuUQQSz67wE=
 		</data>
 		<key>models.bundle/bp_60_fps_10bit.model.input.ios.bin</key>
 		<data>
-		IWcU0Uxr1qKNyG3YAUtzyawtVRk=
+		kLM6z67Nxpwgo4wWD85VI36VHDc=
 		</data>
 		<key>models.bundle/bp_60_fps_10bit.model.ios.bin</key>
 		<data>
-		AYe8VdNjVAjKaxO4gwNVM3lVF5c=
+		M7l+SOQNoRrIp1mfEb5dcVb5MgM=
 		</data>
 		<key>models.bundle/bp_60_fps_10bit_dia_xgboost.model.ios.bin</key>
 		<data>
@@ -210,19 +214,19 @@
 		</data>
 		<key>models.bundle/bp_60_fps_2_10bit.model.ios.bin</key>
 		<data>
-		6FVMEcMBacDxcZLpHV9t4MT4Hng=
+		vLU2CZscqlMlR1skn/RRPghfnSc=
 		</data>
 		<key>models.bundle/bp_60_fps_2_8bit.model.ios.bin</key>
 		<data>
-		sAp1HRkaXjhShUoQiWTPauGL0M4=
+		tERu1r5tHKkOi+LmJnJtDVVgVKw=
 		</data>
 		<key>models.bundle/bp_60_fps_8bit.model.input.ios.bin</key>
 		<data>
-		nXO4iBA4geLsYo33yvodBpn+Klo=
+		3oI3E5uukL5MfPiibrCUmHPP1fY=
 		</data>
 		<key>models.bundle/bp_60_fps_8bit.model.ios.bin</key>
 		<data>
-		wz45A0C6c5rAwlyL+gN7Fp+BvXI=
+		a6qbj382wgGZLmSETE3MvMpT70I=
 		</data>
 		<key>models.bundle/bp_60_fps_8bit_dia_xgboost.model.ios.bin</key>
 		<data>
@@ -242,19 +246,19 @@
 		</data>
 		<key>models.bundle/glucose_60_fps_10bit.model.ios.bin</key>
 		<data>
-		LUbqNc+kc1PnZ868ufugZ0lqQTo=
+		CpGaGS43l6PnNiQczNd+zq67Npg=
 		</data>
 		<key>models.bundle/glucose_60_fps_8bit.model.ios.bin</key>
 		<data>
-		yAnGHsAgiHv0P5T91yqMyErx60M=
+		BNmXPnMo/8B3XuGfsOyLh84UgIk=
 		</data>
 		<key>models.bundle/hemoglobinA1c_60_fps_10bit.model.ios.bin</key>
 		<data>
-		5Xh5CRjm0JnePUr+sYOCk2zgshA=
+		erFiIMDvlGO2Z7ZlfIQDIxaEvJk=
 		</data>
 		<key>models.bundle/hemoglobinA1c_60_fps_8bit.model.ios.bin</key>
 		<data>
-		l3bvNw96hsUsXY2BSXqvsGRimrQ=
+		V6TH0QtUqt/YZtuX8vatIN7oBao=
 		</data>
 		<key>models.bundle/hemoglobinA1c_xgboost.model.bin</key>
 		<data>
@@ -262,11 +266,11 @@
 		</data>
 		<key>models.bundle/hemoglobin_60_fps_10bit.model.ios.bin</key>
 		<data>
-		nyv4CKOaDjaSYA5Zz91yqk8OX6w=
+		HaEi5W10xMPreeP9TJbcaU3LpPA=
 		</data>
 		<key>models.bundle/hemoglobin_60_fps_8bit.model.ios.bin</key>
 		<data>
-		2RbbJLzSG4iiFp+JGjWxrkYu7+M=
+		3s1PGjjbrRbOyUF6BsHrM/Im4Tc=
 		</data>
 		<key>models.bundle/pns.reference.bin</key>
 		<data>
@@ -282,11 +286,11 @@
 		</data>
 		<key>models.bundle/totalCholesterol_60_fps_10bit.model.ios.bin</key>
 		<data>
-		cS0ZKgghT7LGwzGuSu5LQ93eIz4=
+		rXPgDixNJxWHLoOgAG1GMWkthf0=
 		</data>
 		<key>models.bundle/totalCholesterol_60_fps_8bit.model.ios.bin</key>
 		<data>
-		6MZ+eWjusRuCdZNVyrSBNpqvu4w=
+		rJpOMEW+r0nWesmBpswKvLAL/Q8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -309,14 +313,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6ArwcMjLxXGdcDOMooRcmAPRlMQLAKQucUBMUabM2cI=
+			NGr3Qlm6WXMGxira8tEwPHKwFB9meK5+DHJT9xXP+SQ=
 			</data>
 		</dict>
 		<key>Headers/BiosenseSignal-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vSzEJ/i9MfuV8tORSLZx/7SOlL1g7ZhxD+mGPzUs2JE=
+			//yowoMJafQzzdeVOjyi/e1ptnSnurWSKYgWLnUogMU=
 			</data>
 		</dict>
 		<key>Headers/BiosenseSignal.h</key>
@@ -330,84 +334,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/OpAeGV15O+wWL+x23Cf///bJe1BGRoiWQtaxdegXkU=
+			UZgIVGZO9JDky6pnZPAoid2jir2IS8mwGYPD0Xcotsw=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sPbyiKwlEhHtWTf6YHo9corRMV+516DfBJ/mgxrEHgc=
+			sBIDVlYSUStL96Sed51KmSUip3oiUOEmcKH75s8gFLE=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			feNDe6oNXfyzfppzvKatLWVj8DhLHHstKKeRjmn+9RU=
+			xxgthjJ/AAmUAAEM1z5jLlsWPZChzqp+bBTKGNzf3ec=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K/YZ8vMo0Bx1yMHRgI4GMYk7otoBUxxCrMLkGAkCPZQ=
+			RtRgyugZf+u0b2hxyD1XH8tq7LTHYUVQ8V6BvhTw3Jg=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PnWPTo4dkVQZ1a+FQWkq3CFjidzyStZKST+3qExVMb0=
+			V7rUfXtUUZlsezzbLbqf8+GK/4A8kexRBKmeJ2E4ib0=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K/YZ8vMo0Bx1yMHRgI4GMYk7otoBUxxCrMLkGAkCPZQ=
+			RtRgyugZf+u0b2hxyD1XH8tq7LTHYUVQ8V6BvhTw3Jg=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8pfMacygwR57W81Wq+H60KcxZY2nOYfzaIWBJi6oKiY=
+			W5NUoRKG4Mcd5YAQSoCxogp5Fd1326AoBTwNpYzCNyA=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			feNDe6oNXfyzfppzvKatLWVj8DhLHHstKKeRjmn+9RU=
+			xxgthjJ/AAmUAAEM1z5jLlsWPZChzqp+bBTKGNzf3ec=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hIJs3KXb1UFK+19V+S26xMf27p/ZvGN+JJuEHspgRCU=
+			pKXjA5g6jarLicgpqM/La62AOg+ygh82LA2uNj0juT0=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fA+SYt3S9xzlpsnZ2Dzs47Tj2qRQpJaO5TbOU3doV0o=
+			sjUEUAk8NmxYWntg9axWz3Bfex0xJneYfA4PbAHLpOg=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hIJs3KXb1UFK+19V+S26xMf27p/ZvGN+JJuEHspgRCU=
+			pKXjA5g6jarLicgpqM/La62AOg+ygh82LA2uNj0juT0=
 			</data>
 		</dict>
 		<key>Modules/BiosenseSignal.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			D1ogwiZymE04vdIOil6huz8C6SKKSsQIFK6xAs+YD7g=
+			Imr+5Dqp1F4cW921B5MvtD3fTRWZGp3vLnydnihF3d0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -480,11 +484,18 @@
 			1LIPTuanKfsebV6fCW/h6dFbK8B8WW9DQHCNOt2Mdzo=
 			</data>
 		</dict>
+		<key>Resource.bundle/LoggerConfig.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			oez0RJgMab9ZI65vEbDe70KuiR9wVEVME75AYaxDwnU=
+			</data>
+		</dict>
 		<key>Resource.bundle/Version.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oXMQAkCS6o0QLT7FaHPOVaqFHkycbkjsZGOeQIdXivM=
+			DugU6ZqbrrrSs44EUMfmR4jkzMlnZKyeWfke93KPRcA=
 			</data>
 		</dict>
 		<key>certificate.pem</key>
@@ -554,14 +565,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			AzfDuJC4N58RHWcQVhdRy7XNaTztS5PXiq0CYtoJwus=
+			pfec/kNs6uWm++eE0kzn59ASh3t26MFcWeck2DQE+1s=
 			</data>
 		</dict>
 		<key>models.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			I/9F7CS7fm/TqdptgSUYNPPkfUXzTAkr5pfopTT+VLI=
+			Esa9XpNyfKAt+9eFoLmda9tWiGoDs6TnHwQkFSXfZME=
 			</data>
 		</dict>
 		<key>models.bundle/_CodeSignature/CodeRequirements</key>
@@ -575,14 +586,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6CzMn6o5A93cdkkbicmjp9jUX+RpT4lsydj1yFsu+XA=
+			wEhfAMiYypWGIFsbgd/rq4XKFnHdQ6UxzNLWjDiXf24=
 			</data>
 		</dict>
 		<key>models.bundle/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YfKwshJYPk4sAb8a+LvG9Z7S2mdke8YnB5aMai14AbI=
+			cG/lRCYF6BxR0dZH1JNYAqI9/4eR64G/qz89vaXsf5A=
 			</data>
 		</dict>
 		<key>models.bundle/_CodeSignature/CodeSignature</key>
@@ -596,35 +607,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rEtWo9iH+XIRu1CsZeODPhjiM1sYZfQu3ZcVtHJ2zV4=
+			LKSZ6QGdptbeeJw+EaWz7Hy+k1U6iqOfGVFoDa0/vJg=
 			</data>
 		</dict>
 		<key>models.bundle/bp_135_fps.model.polar.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+UX9xOG7h4bpKz1KzuykxMyDT+HSARPVQjNy7TQ81o0=
+			QPOApjN34VGRVgmgfdSpdGF4r+k0k4fHgeyw60gX3LM=
 			</data>
 		</dict>
 		<key>models.bundle/bp_135_fps_2.model.polar.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bp8Sn/nH+AAdZRTTKAyJ5Wh74bE8gNHug5FcdmzJX+M=
+			23xA02E6YsSCXsjY/UcFTPuZ4XBo7Jhze1DWddfb1Bk=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_10bit.model.input.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jQJ55VRGxpMq8n2q8rPMcPH14CyTDcl8uo6DBIe7I3c=
+			sxzv9uwcl0bnwDxfJup9r3Xg0cEhojjTFAxefZhVSGM=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_10bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			csnezHWYWJJeFIIxNTrGWMi7Sfp2PrfxVHh/KkgWYWc=
+			FZRG8PCVoYiZ/yO5c2h+KZTmQz9Jd1riRynOBuhwEpM=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_10bit_dia_xgboost.model.ios.bin</key>
@@ -645,28 +656,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bf0o/i3QK7UlDC2Jvd/Q8s+kb/+rWUV3glqoBrpF92k=
+			AqbixczOuKHQopX8DjuOVqyF0T0rufZ3yfQMElJ6YRU=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_2_8bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JVZi93plX+6bphs+feCCTtD3cw0YJoL7QM+5Njezkfc=
+			255T0Ej+g8gOPSPuDtsBVLKMFmHy+37D1lcAld7qrgE=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_8bit.model.input.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gkyVqBcjSKAupbfuKekPzswMwZ2wCvrxEF1Ik2zVlF0=
+			OmjAiCMwNRnrpIK8YA+GZYx+TG69LEqW31//t+4Ryl8=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_8bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UVMK45NGZWKhrLmV4BzFOsSiu56hKjAdT/1v+mCWHGs=
+			4crMTql3AREFpIKcI/FK9Agd+byZo2WKJPFCCok4WUI=
 			</data>
 		</dict>
 		<key>models.bundle/bp_60_fps_8bit_dia_xgboost.model.ios.bin</key>
@@ -701,28 +712,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0lwvOuRwBT4XTapGoPYAUVZaJd3T2bdY+h7j3lfkay4=
+			kzh7P7uoAbBhu70kLHlVpm0yzmWFxBbRt4LlSEDq8S0=
 			</data>
 		</dict>
 		<key>models.bundle/glucose_60_fps_8bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BVA4155HES3isXAH05lh2keQFnleS5bFgs3b9A/o9Tw=
+			CEMr4Ih3rmrKsbSmmsq1UyCUGWnDctumusFyNCDBpZQ=
 			</data>
 		</dict>
 		<key>models.bundle/hemoglobinA1c_60_fps_10bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XNGUY64+k9Bo6m2srH+WeCBBMVGXzvDD/NZybo2xY+I=
+			WPKS8ROJJniAA62g1JKUTaAEty3cgnur3ADmFC4dJEo=
 			</data>
 		</dict>
 		<key>models.bundle/hemoglobinA1c_60_fps_8bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			J0x+GhX3v4HDw3WoeLYFbc47qR+UsgmnthXXecaU1Lc=
+			Do7koIHFLZUIHmO5GL0SNU7igxr8GZc9L4qDBBdhlkI=
 			</data>
 		</dict>
 		<key>models.bundle/hemoglobinA1c_xgboost.model.bin</key>
@@ -736,14 +747,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+OPCDeQyghEX8ux3UgC4m0sR/BfLDUHLfcY2BOACYJ0=
+			As4OoFT5Bek5DlK2VgPZ99XY4oWbFgN4XDHntXFTJcQ=
 			</data>
 		</dict>
 		<key>models.bundle/hemoglobin_60_fps_8bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hp9MwODDfrGHhvQLoGFj9bF0SU1lhb43ttafei1f7kc=
+			Jx2ijBSDRa0+RIVOgVLR481d8589HZhnfdM7gaoBTJo=
 			</data>
 		</dict>
 		<key>models.bundle/pns.reference.bin</key>
@@ -771,14 +782,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HAjfVjGwTX4T451mdg3tSJSWCLG39ZU3jJ8RCzcFUHU=
+			fW3XfTNd/3e9H9gYp7ahiDebpf3ZNJl8ZUvaT8+YQNI=
 			</data>
 		</dict>
 		<key>models.bundle/totalCholesterol_60_fps_8bit.model.ios.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wjeD0AgciTSJEoJy4uRHdiIeeIXnRm2EGbCGUSTNESw=
+			jI536MnfYKS8SIDi6fqPIJbTRVmIKZyKKDlLkqhGTUU=
 			</data>
 		</dict>
 	</dict>

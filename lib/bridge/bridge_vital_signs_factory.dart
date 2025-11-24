@@ -42,8 +42,14 @@ import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_stress_
 import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_stress_level.dart';
 import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_wellness_index.dart';
 import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_wellness_level.dart';
+import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_pulse_pressure.dart';
+import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_mean_arterial_pressure.dart';
+import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_cardiac_workload.dart';
+import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_ascvd_risk_level.dart';
+import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/ascvd_risk_level.dart';
 import 'package:biosensesignal_flutter_sdk/vital_signs/vital_signs_results.dart';
 import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/wellness_level.dart';
+import 'package:biosensesignal_flutter_sdk/vital_signs/vitals/vital_sign_body_tension_score.dart';
 
 Map<int, VitalSign Function(dynamic value, VitalSignConfidence? confidence)>
     vitalSignsResolver = {
@@ -82,6 +88,11 @@ Map<int, VitalSign Function(dynamic value, VitalSignConfidence? confidence)>
       VitalSignTypes.highFastingGlucoseRisk: (dynamic value, VitalSignConfidence? confidence) => VitalSignHighFastingGlucoseRisk(HighFastingGlucoseRisk.values[value as int]),
       VitalSignTypes.highTotalCholesterolRisk: (dynamic value, VitalSignConfidence? confidence) => VitalSignHighTotalCholesterolRisk(HighTotalCholesterolRisk.values[value as int]),
       VitalSignTypes.lowHemoglobinRisk: (dynamic value, VitalSignConfidence? confidence) => VitalSignLowHemoglobinRisk(LowHemoglobinRisk.values[value as int]),
+      VitalSignTypes.pulsePressure: (dynamic value, VitalSignConfidence? confidence) => VitalSignPulsePressure(value as int),
+      VitalSignTypes.meanArterialPressure: (dynamic value, VitalSignConfidence? confidence) => VitalSignMeanArterialPressure(value as int),
+      VitalSignTypes.cardiacWorkload: (dynamic value, VitalSignConfidence? confidence) => VitalSignCardiacWorkload(value as double),
+      VitalSignTypes.ascvdRiskLevel: (dynamic value, VitalSignConfidence? confidence) => VitalSignAscvdRiskLevel(AscvdRiskLevel.values[value as int]),
+      VitalSignTypes.bodyTensionScore: (dynamic value, VitalSignConfidence? confidence) => VitalSignBodyTensionScore(value as int),
 };
 
 VitalSign? createVitalSign(Map<String, dynamic> data) {
